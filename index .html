@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>matcha girlie ✿ my tin log</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&family=Sacramento&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- floating sticker decorations -->
+  <div class="deco deco-1" aria-hidden="true">🍵</div>
+  <div class="deco deco-2" aria-hidden="true">✿</div>
+  <div class="deco deco-3" aria-hidden="true">🌿</div>
+  <div class="deco deco-4" aria-hidden="true">🎀</div>
+  <div class="deco deco-5" aria-hidden="true">✿</div>
+  <div class="deco deco-6" aria-hidden="true">🍵</div>
+
+  <main>
+
+    <!-- hero -->
+    <header class="hero">
+      <p class="hero-eyebrow">✿ my personal collection ✿</p>
+      <h1 class="hero-title">matcha<br/><span class="script">girlie</span></h1>
+      <p class="hero-sub">rating every tin i sip, one bowl at a time</p>
+      <div class="hero-hearts" aria-hidden="true">♡ &nbsp; ♡ &nbsp; ♡</div>
+    </header>
+
+    <!-- stats band -->
+    <section class="stats-band" id="stats-band" aria-label="Collection stats">
+      <div class="stat">
+        <span class="stat-num" id="stat-total">0</span>
+        <span class="stat-lbl">tins logged</span>
+      </div>
+      <div class="stat-sep" aria-hidden="true">✿</div>
+      <div class="stat">
+        <span class="stat-num" id="stat-avg">—</span>
+        <span class="stat-lbl">avg rating</span>
+      </div>
+      <div class="stat-sep" aria-hidden="true">✿</div>
+      <div class="stat">
+        <span class="stat-num" id="stat-fav">—</span>
+        <span class="stat-lbl">fave right now</span>
+      </div>
+    </section>
+
+    <!-- add form -->
+    <section class="form-section" aria-label="Add a matcha tin">
+      <div class="form-card">
+        <h2 class="form-heading">add a tin <span aria-hidden="true">🍃</span></h2>
+        <div class="form-row">
+          <div class="form-field">
+            <label class="form-label" for="tin-name">tin name</label>
+            <input type="text" id="tin-name" class="form-input" placeholder="e.g. Ippodo Ummon" maxlength="60" autocomplete="off" />
+          </div>
+          <div class="form-field form-field--narrow">
+            <label class="form-label" for="tin-grade">grade</label>
+            <select id="tin-grade" class="form-input">
+              <option value="">any</option>
+              <option value="Ceremonial">Ceremonial</option>
+              <option value="Latte">Latte</option>
+              <option value="Culinary">Culinary</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label class="form-label" for="tin-notes">notes</label>
+            <input type="text" id="tin-notes" class="form-input" placeholder="grassy, sweet, umami..." maxlength="120" autocomplete="off" />
+          </div>
+        </div>
+        <div class="form-row form-row--bottom">
+          <div class="form-field">
+            <label class="form-label">rating</label>
+            <div class="star-picker" id="star-picker" role="group" aria-label="Star rating">
+              <button class="star" data-v="1" aria-label="1 star">★</button>
+              <button class="star" data-v="2" aria-label="2 stars">★</button>
+              <button class="star" data-v="3" aria-label="3 stars">★</button>
+              <button class="star" data-v="4" aria-label="4 stars">★</button>
+              <button class="star" data-v="5" aria-label="5 stars">★</button>
+            </div>
+          </div>
+          <button class="add-btn" id="add-btn" aria-label="Add tin to log">
+            add to log <span aria-hidden="true">✿</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- sort controls -->
+    <section class="list-header">
+      <h2 class="list-title">the collection</h2>
+      <div class="sort-btns" role="group" aria-label="Sort tins">
+        <button class="sort-btn active" data-sort="recent">recent</button>
+        <button class="sort-btn" data-sort="rating">top rated</button>
+        <button class="sort-btn" data-sort="name">a–z</button>
+      </div>
+    </section>
+
+    <!-- tin grid -->
+    <section class="tin-grid" id="tin-grid" aria-live="polite" aria-label="Matcha tin log">
+      <!-- populated by JS -->
+    </section>
+
+    <!-- empty state -->
+    <div class="empty-state" id="empty-state">
+      <p class="empty-icon" aria-hidden="true">🍵</p>
+      <p class="empty-text">no tins yet — add your first above</p>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>made with matcha & love ♡</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
